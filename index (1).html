@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
+
+  <!-- CSS is linked inside this HTML file using the <style> tag -->
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #111827, #1d4ed8);
+      color: #1f2937;
+    }
+
+    .card {
+      width: min(100%, 560px);
+      padding: 40px 28px;
+      text-align: center;
+      background: #ffffff;
+      border-radius: 18px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    h1 {
+      margin-bottom: 14px;
+      color: #1d4ed8;
+    }
+
+    p {
+      margin-bottom: 22px;
+      line-height: 1.6;
+    }
+
+    a {
+      display: inline-block;
+      padding: 12px 22px;
+      color: #ffffff;
+      background: #1d4ed8;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+
+    a:hover {
+      background: #1e40af;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Hello, GitHub!</h1>
+    <p>This is a simple website with HTML and CSS in one file.</p>
+    <a href="https://github.com/">Visit GitHub</a>
+  </main>
+</body>
+</html>
